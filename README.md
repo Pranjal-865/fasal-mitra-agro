@@ -1,6 +1,6 @@
 # Kisan Mitra
 
-AgriConnect — Master Project Prompt (SIH 2026)
+AgriConnect — Master Project  (SIH 2026)
 
 1. One-line Pitch
 
